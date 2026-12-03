@@ -1,0 +1,24 @@
+
+# Maven build files
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Java compiled files
+*.class
+
+# Spring Boot logs
+*.log
+
+# H2 local database
+data/
+*.mv.db
+*.trace.db
+
+# IDE files
+.classpath
+.project
+.settings/
